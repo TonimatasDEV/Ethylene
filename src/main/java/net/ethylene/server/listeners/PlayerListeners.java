@@ -35,7 +35,7 @@ public class PlayerListeners {
         handler.addListener(PlayerDisconnectEvent.class, event -> Audiences.all().sendMessage(Component.text(event.getPlayer().getUsername() + " left the game").style(Style.style(NamedTextColor.YELLOW))));
         
         handler.addListener(PlayerPickBlockEvent.class, event -> {
-            Material material = event.getBlock().registry().material();
+            Material material = event.getBlock().material();
 
             if (material == null) {
                 return;
