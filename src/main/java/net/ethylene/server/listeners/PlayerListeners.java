@@ -26,7 +26,7 @@ public class PlayerListeners {
 
             Player player = event.getPlayer();
             event.setSpawningInstance(Levels.OVERWORLD);
-            player.setRespawnPoint(new Pos(0, 42, 0));
+            player.setRespawnPoint(new Pos(0, 100, 0));
             player.setSkin(PlayerSkin.fromUsername(player.getUsername()));
             player.setGameMode(GameMode.CREATIVE);
         });
